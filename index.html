@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sneakers — Product</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="shell">
+    <!-- Header -->
+    <header class="nav">
+      <div class="row">
+        <div class="brand">sneakers</div>
+        <nav class="links">
+          <a href="#">Collections</a>
+          <a href="#">Men</a>
+          <a href="#">Women</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+        <div class="spacer"></div>
+        <div class="icons">
+          <!-- Cart icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 5h2l1.6 9.2A2 2 0 0 0 9.6 16h7.9a2 2 0 0 0 2-1.6L21 8H7" stroke="#111114" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1.5" fill="#111114"></circle>
+            <circle cx="18" cy="20" r="1.5" fill="#111114"></circle>
+          </svg>
+          <!-- Avatar placeholder -->
+          <span class="avatar" src ="images/image-avatar.png"></span>
+        </div>
+      </div>
+      <div class="divider"></div>
+    </header>
+
+    
+    <!-- Product Card -->
+    <section class="card">
+      <div class="grid">
+        <!-- Left: gallery -->
+        <div>
+          <figure class="hero">
+            <img id="mainImage" src="images/image-product-1.jpg" alt="Sneakers">
+          </figure>
+          <div class="thumbs" id="thumbs">
+            <button class="thumb active" data-src="assets/product-1.jpg" aria-label="Preview 1">
+              <img src="images/image-product-1.jpg" alt="">
+            </button>
+            <button class="thumb" data-src="assets/product-2.jpg" aria-label="Preview 2">
+              <img src="images/image-product-2.jpg" alt="">
+            </button>
+            <button class="thumb" data-src="assets/product-3.jpg" aria-label="Preview 3">
+              <img src="images/image-product-3.jpg" alt="">
+            </button>
+            <button class="thumb" data-src="assets/product-4.jpg" aria-label="Preview 4">
+              <img src="images/image-product-4.jpg" alt="">
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: details -->
+        <div>
+          <div class="eyebrow">SNEAKER COMPANY</div>
+          <h1>Fall Limited Edition<br/>Sneakers</h1>
+          <p class="desc">
+            These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole,
+            they’ll withstand everything the weather can offer.
+          </p>
+
+          <div class="price-row">
+            <div class="price" id="currentPrice">$125.00</div>
+            <span class="badge">50%</span>
+          </div>
+          <div class="strike">$250.00</div>
+
+          <div class="controls">
+            <div class="qty" aria-label="Quantity selector">
+              <button id="minus" aria-label="Decrease">−</button>
+              <span id="qty">0</span>
+              <button id="plus" aria-label="Increase">+</button>
+            </div>
+            <button class="cta" id="addToCart">
+              <svg class="cart-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 5h2l1.6 9.2A2 2 0 0 0 9.6 16h7.9a2 2 0 0 0 2-1.6L21 8H7" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10" cy="20" r="1.5" fill="#fff"></circle>
+                <circle cx="18" cy="20" r="1.5" fill="#fff"></circle>
+              </svg>
+              Add to cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
